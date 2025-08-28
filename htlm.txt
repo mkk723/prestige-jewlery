@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prestige Jewelry</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Prestige Jewelry</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Accueil</a></li>
+        <li><a href="#">Produits</a></li>
+        <li><a href="#">À propos</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Élégance. Raffinement. Prestige.</h2>
+    <p>Découvrez nos bijoux de luxe pour sublimer votre style.</p>
+    <a href="#" class="btn">Voir nos collections</a>
+  </section>
+
+  <section class="products">
+    <h2>Nos Bijoux</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="https://via.placeholder.com/250x250?text=Bague+Or" alt="Bague en or">
+        <h3>Bague en Or</h3>
+        <p>Prix : 249€</p>
+        <button>Ajouter au panier</button>
+      </div>
+      <div class="product-card">
+        <img src="https://via.placeholder.com/250x250?text=Collier+Diamant" alt="Collier diamant">
+        <h3>Collier Diamant</h3>
+        <p>Prix : 799€</p>
+        <button>Ajouter au panier</button>
+      </div>
+      <div class="product-card">
+        <img src="https://via.placeholder.com/250x250?text=Bracelet+Argent" alt="Bracelet en argent">
+        <h3>Bracelet en Argent</h3>
+        <p>Prix : 129€</p>
+        <button>Ajouter au panier</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Prestige Jewelry. Tous droits réservés.</p>
+  </footer>
+</body>
+</html>
